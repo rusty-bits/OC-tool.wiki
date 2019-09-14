@@ -8,6 +8,8 @@ then place your config.plist file in the appropriate directory, or copy and edit
 
 `cp Docs/SampleFull.plist DEBUG/config.plist` for making a debug version
 
+[[images/basicInstall.png]]
+
 ---
 
 **Usage**: (*for building release configuration*)
