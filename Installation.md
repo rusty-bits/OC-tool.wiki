@@ -1,4 +1,30 @@
-# Installation
+**Installation**:
 
-`git clone https://github.com/rusty-bits/OC-tool`  
+`git clone https://github.com/rusty-bits/OC-tool`   
 `cd OC-tool`
+
+then place your config.plist file in the appropriate directory, or copy and edit one of the sample plist files. eg.    
+`cp Docs/SampleFull.plist RELEASE/config.plist` for making a release version
+
+`cp Docs/SampleFull.plist DEBUG/config.plist` for making a debug version
+
+---
+
+**Usage**: (*for building release configuration*)
+
+edit `RELEASE/config.plist` as appropriate.  
+
+`./OC-tool build release`
+
+This will create a `RELEASE/EFI` directory with all the required files, this can be copied to an EFI partition
+
+---
+
+**Usage**: (*for building debug configuration*)
+
+edit `DEBUG/config.plist` as needed.  
+
+`./OC-tool build debug`
+
+This will create a `DEBUG/EFI` directory with all the required files, this can be copied to an EFI partition
+
