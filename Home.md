@@ -1,3 +1,4 @@
 Welcome to the OC-tool wiki!
 
 
+[[images/help.png]]
