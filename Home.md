@@ -19,3 +19,13 @@ The files are then copied to an EFI folder that can be dropped right into a boot
 - ACPI files are always copied from `extras` if they exist there, and are enabled in `config.plist`  
 - unsure if macOS Catalina will support bash commands right out of the box, rewrote code to be POSIX compliant so it will run without issue in sh  
 
+---
+
+The first run will pull and build all needed files.  
+[[images/firstRun.png]]
+
+---
+
+Subsequent runs will only pull and build new or changed requirements.  
+For example, the Shell.efi tool has been enabled in `config.plist`   
+[[images/addShellTool.png]]
