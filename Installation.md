@@ -12,7 +12,7 @@ then place your config.plist file in the appropriate directory, or copy and edit
 
 ---
 
-**Usage**: (*for building release configuration*)
+**Basic usage**: (*for building release configuration*)
 
 edit `RELEASE/config.plist` as appropriate.  
 
@@ -22,7 +22,7 @@ This will create a `RELEASE/EFI` directory with all the required files, this can
 
 ---
 
-**Usage**: (*for building debug configuration*)
+**Basic usage**: (*for building debug configuration*)
 
 edit `DEBUG/config.plist` as needed.  
 
