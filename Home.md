@@ -1,21 +1,14 @@
-Welcome to the OC-tool wiki!
+## Welcome to the OC-tool wiki!  
 
+This tool will download and build an `EFI` folder for the [OpenCore bootloader front end](https://github.com/acidanthera/OpenCorePkg).  
+More information about OpenCore can be found over on [InsanelyMac](https://www.insanelymac.com/forum/723-opencore/)
 
-**Short description of the tool process**
-
-When first run the tool will pull and build needed base files.
-
-Next, it will clone or update any required driver packages based on the UEFI/Drivers section of `config.plist`, then build any new or changed packages. 
-
-It then does the same for the kexts based on the Kernel/Add section of `config.plist` and then the ACPI/Add section.  
-
-The files are then copied to an EFI folder that can be dropped right into a boot partition, and if `config.plist` has RequireVault set then `vault.plist` and `vault.sig` will be created automatically, and `OpenCore.efi` will be updated.  
+The tool will read through the `config.plist` file to see what Kexts, Drivers, and ACPI files are set to enabled. It will download and build all required resources and then copy them to an `EFI` folder that can be dropped into a boot partition. It also checks the Misc/Security/RequireVault setting in `config.plist` and builds the required `vault.plist` and `vault.sig` files automatically.    
 
 ---
 
 **Notes:**
-
-- code needs cleaning, I'm working on it   
+   
 - ACPI files are always copied from `extras` if they exist there, and are enabled in `config.plist`  
 - unsure if macOS Catalina will support bash commands right out of the box, rewrote code to be POSIX compliant so it will run without issue in sh  
 
