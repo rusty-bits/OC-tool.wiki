@@ -1,0 +1,40 @@
+[[images/help.png]]
+---
+
+# Commands 
+  
+**build**  
+The build command will read the config.plist file and build an EFI folder based on it.  
+It will check if the resources have already been built, if not it will download and build them.
+If the resource can't be built the tool will check the `extras` directory for the missing resource and give an error if the resource can't be found.  
+  
+**copy**  
+The copy command works similarly to the build command, but it will check the `extras` directory first for resources, if they don't exist in `extras` it will then download or build any required resources.  
+This is useful if there is a specific version of a Kext, Driver etc. that you wish to use instead of one build from a repo.  
+
+---
+
+# Options  
+
+**-h**  
+help - shows the help text and then exits  
+
+**-o**  
+open - opens up to the EFI folder in macOS Finder when the build is complete  
+
+**-q**
+quiet - suppress output messages on the command line  
+
+**-u**  
+update - if used alone `./OC-tool -u` it will check for updates on all downloaded repos and then exit.  If used before the `build` or `copy` command `./OC-tool -u build ...` it will first check for updates, then build the EFI.  
+
+**-v**  
+version - lowercase v - print the version info then exit  
+
+**-V**  
+Verbose - uppercase V - output all messages to the screen instead of the log file.  Useful for getting more detail when checking for updates `./OC-tool -uV`  
+
+**-X**  
+remove - uppercase X - removes the downloaded and built resources stored in the `resources` directory.  If used alone `./OC-tool -X` it will remove the resources directory and exit.  If used before a command `./OC-tool -X build ...` it will first delete the resources then perform the command.  
+If used before the update option `./OC-tool -Xu ...` the `resources` directory will be removed but OC-tool itself will still be checked for updates.  
+If used after the update option `./OC-tool -uX ...` the `resources` will not be removed.  Why would you want to update the `resources` only to delete them?  
