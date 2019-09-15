@@ -7,10 +7,16 @@
 The build command will read the config.plist file and build an EFI folder based on it.  
 It will check if the resources have already been built, if not it will download and build them.
 If the resource can't be built the tool will check the `extras` directory for the missing resource and give an error if the resource can't be found.  
+The build command needs to be told which type of resources it is building, currently either debug or release `.OC-tool build debug` or `./OC-tool build release`  
   
 **copy**  
 The copy command works similarly to the build command, but it will check the `extras` directory first for resources, if they don't exist in `extras` it will then download or build any required resources.  
 This is useful if there is a specific version of a Kext, Driver etc. that you wish to use instead of one build from a repo.  
+The copy command needs to be told which type of resources it is building, currently either debug or release `.OC-tool copy debug` or `./OC-tool copy release`
+
+*note:*  
+Both commands and types can be shortened to one letter  
+e.g. `./OC-tool b r` can be used for `./OC-tool build release`  
 
 ---
 
