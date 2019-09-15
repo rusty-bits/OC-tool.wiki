@@ -22,10 +22,12 @@ The files are then copied to an EFI folder that can be dropped right into a boot
 ---
 
 The first run will pull and build all needed files.  
+
 [[images/firstRun.png]]
 
 ---
 
 Subsequent runs will only pull and build new or changed requirements.  
 For example, the Shell.efi tool has been enabled in `config.plist`   
+
 [[images/addShellTool.png]]
