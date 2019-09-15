@@ -16,7 +16,7 @@ The copy command needs to be told which type of resources it is building, curren
 
 *note:*  
 Both commands and types can be shortened to one letter  
-e.g. `./OC-tool b r` can be used for `./OC-tool build release`  
+for example `./OC-tool b r` can be used in place of `./OC-tool build release`  
 
 ---
 
