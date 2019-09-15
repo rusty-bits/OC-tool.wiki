@@ -35,4 +35,8 @@ Kexts, Drivers, and ACPI files that OpenCore-tool can not build or that you want
 The build command first builds what it can, and then will check the extras directory for any files needed in the EFI directory.  
 The copy command first checks the extras directory for needed files, and uses those if they are found, then it will build any remaining files neede for the EFI directory.  
 
-The one exception is ACPI files, the tool will always use an ACPI file found in the extras directory before trying to compile a .dsl file (if one exists) for both the build and copy commands.  
+The one exception is ACPI files, the tool will always use an ACPI file found in the extras directory before trying to compile a .dsl file (if one exists) for both the build and copy commands.   
+
+Here, the HfsPlus.efi file is enabled in `config.plist` but no resources exist for the tool to build it.  
+Obtain HfsPlus.efi, place it in the `extras` directory then run the command again.  
+[[images/fileNotFound.png]]
