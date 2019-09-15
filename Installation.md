@@ -1,11 +1,16 @@
-## Example for installing and building a RELEASE version of OpenCore  
+## Installation  
+
+`git clone https://github.com/rusty-bits/OC-tool`  
+`cd OC-tool`  
+
+### Example for installing and building a RELEASE version of OpenCore  
 
 - Clone the OC-tool repository  
 `git clone https://github.com/rusty-bits/OC-tool`  
 - Enter the OC-tool directory  
 `cd OC-tool`  
-- The `config.plist` file that OC-tool will use for this build needs to be placed in the RELEASE directory  
-For this example we will copy the SampleFull.plist from the OpenCore repository  
+- The `config.plist` file that OC-tool will use for this example build needs to be placed in the RELEASE directory  
+For this example we will copy the SampleFull.plist from the OpenCorePkg repository which has been placed in the Docs directory  
 `cp Docs/SampleFull.plist RELEASE/config.plist`  
 - The `config.plist` needs to be edited for resources and options specific to the hardware it will run on.  
 The [Configuration.pdf](https://github.com/acidanthera/OpenCorePkg/blob/master/Docs/Configuration.pdf) document from the [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) repository explains the settings in some detail. Take the time to read it and then edit your `config.plist`  
