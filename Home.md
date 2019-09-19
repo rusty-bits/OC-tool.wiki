@@ -21,6 +21,6 @@ The first run will pull and build all needed files.
 ---
 
 Subsequent runs will only pull and build new or changed requirements.  
-For example, the Shell.efi tool has been enabled in `config.plist`   
+For example, here the Shell.efi tool has been enabled in `config.plist`   
 
 [[images/addShellTool.png]]
