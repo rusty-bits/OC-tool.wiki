@@ -18,9 +18,13 @@ The completed `EFI` folder will be placed in the appropriate `DEBUG` or `RELEASE
 
 ---
 
-**Description of files in `tool-files` directory:**  
+**Description of files in `.tool-files` directory:**  
 
-`repo.plist` is a plist linking efi and kext files to their repositories  
+`base-resources` base resources for EFI directory  
+
+`repo.plist` plist linking efi and kext files to their repositories  
+
+`requirements` tools required to build EFI  
 
 `usage.msg` usage message  
 

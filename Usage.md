@@ -32,12 +32,16 @@ open - opens up to the EFI folder in macOS Finder when the build is complete
 quiet - suppress output messages on the command line  
 
 **-u**  
-update - if used alone `./OC-tool -u` it will check for updates on all downloaded repos and then exit.  If used before the `build` or `copy` command `./OC-tool -u build ...` it will first check for updates, then build the EFI.  
+update - lowercase u - if used alone `./OC-tool -u` it will check for updates on all downloaded repos and then exit.  If used before the `build` or `copy` command `./OC-tool -u build ...` it will first check for updates, then build the EFI.  
 
 **-v**  
 version - lowercase v - print the version info then exit  
 
-**-U** - uppercase U - functions same as lowercase -u option but will only build the EFI if there were changes  
+**-T**  
+Text based User Interface - doesn't do much right now, just an idea I'm playing with  
+
+**-U**  
+update - uppercase U - functions same as lowercase -u option but will only build the EFI if there were changes  
 
 **-V**  
 Verbose - uppercase V - output all messages to the screen instead of the log file.  Useful for getting more detail when checking for updates `./OC-tool -uV`  
