@@ -1,4 +1,4 @@
-[[images/help.jpeg]]
+[[images/help.png]]
 ---
 
 # Commands 
