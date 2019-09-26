@@ -2,14 +2,14 @@ For those who wish to use the tool from the Finder rather than the Terminal you 
 Keep in mind that this is still a command line tool, so `xcodebuild`, `nasm`, and `mtoc` tools will still need to be present.  
 
 
-### 1. Clone the `OC-tool` repo  
+### 1. Clone the `OC-tool` repo  (if you don't have it already)  
 [[images/finder01.png]]  
   
 Open the Terminal app and enter `git clone https://github.com/rusty-bits/OC-tool`  
 
 ***
 
-### 2. Open the new `OC-tool` folder  
+### 2. Open the `OC-tool` folder  
 [[images/finder02.png]]  
 
 ***
