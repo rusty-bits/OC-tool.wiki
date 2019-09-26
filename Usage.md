@@ -14,9 +14,11 @@ The copy command works similarly to the build command, but it will check the `ex
 This is useful if there is a specific version of a Kext, Driver etc. that you wish to use instead of one build from a repo.  
 The copy command needs to be told which type of resources it is building, currently either debug or release `.OC-tool copy debug` or `./OC-tool copy release`
 
-*note:*  
+*notes:*  
 Both commands and types can be shortened to one letter  
 for example `./OC-tool b r` can be used in place of `./OC-tool build release`  
+
+Double clicking `OC-tool` in the finder is the same as running `./OC-tool -uo build release` in the command line  
 
 ---
 
@@ -28,7 +30,7 @@ help - shows the help text and then exits
 **-o**  
 open - opens up to the EFI folder in macOS Finder when the build is complete  
 
-**-q**
+**-q**  
 quiet - suppress output messages on the command line  
 
 **-u**  
@@ -41,7 +43,7 @@ version - lowercase v - print the version info then exit
 Text based User Interface - doesn't do much right now, just an idea I'm playing with  
 
 **-U**  
-update - uppercase U - functions same as lowercase -u option but will only build the EFI if there were changes  
+Update - uppercase U - functions same as lowercase -u option but will only build the EFI if there were changes  
 
 **-V**  
 Verbose - uppercase V - output all messages to the screen instead of the log file.  Useful for getting more detail when checking for updates `./OC-tool -uV`  
