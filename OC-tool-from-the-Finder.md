@@ -13,10 +13,10 @@ Open the Terminal app and enter `git clone https://github.com/rusty-bits/OC-tool
 [[images/finder02.png]]  
 
 ***
-### 3. Copy your `config.plist` to the `RELEASE` folder
+### 3. Copy your `config.plist` to the `RELEASE` folder, then run `OC-tool`  
 [[images/finder03.png]]  
-1. first, copy `config.plist` into the `RELEASE` folder  
-2. then double click the `OC-tool`  
+1. copy `config.plist` into the `RELEASE` folder  
+2. double-click `OC-tool` to run it  
 
 ***
 
@@ -37,24 +37,29 @@ Place `HfsPlus.efi` in the `extras` folder then double click `OC-tool` to contin
 ### 6. Tool will pull and build needed resources  
 [[images/finder06.png]]  
 
-Tool will create `resources` folder  
-Build required resources  
-Create an `EFI` folder and copy them in  
+Tool will  
+- create `resources` folder  
+- build required resources  
+- create an `EFI` folder and copy the resources in  
 
 ***
 
 ### 7. Done  
 [[images/finder07.png]]
 
-When finished, OC-tool will open up to the `EFI` folder  
-Keep note of any warnings, for example shown here is the warning that the `Sample.plist` structure has changed. You will need to check and update your `config.plist` file.  
+When finished, OC-tool will open up to the `EFI` folder in the Finder  
+Keep note of any warnings, for example shown here is the warning that the `Sample.plist` structure has changed. This indicates some changes were made to OpenCore and you should check and update your `config.plist` file.  
 
 ***
 
-### Running tool after changes  
+### Running tool after changes to `config.plist` or updates to resources  
 [[images/finder08.png]]
 
-On subsequent runs, OC-tool will check for updates, then create a new `EFI` based on any changes made in `config.plist`
+On subsequent runs, OC-tool will  
+- check for updates  
+- pull or build new or changed resources  
+- create a new `EFI` based on any changes made in `config.plist`  
+
 Shown here `IntelMausi.kext` was enabled, `HfsPlus.efi` and `AppleGenericInput.efi` were disabled.  
 
 ***
