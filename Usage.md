@@ -18,7 +18,7 @@ The copy command needs to be told which type of resources it is building, curren
 Both commands and types can be shortened to one letter  
 for example `./OC-tool b r` can be used in place of `./OC-tool build release`  
 
-Double clicking `OC-tool` in the finder is the same as running `./OC-tool -uo build release` in the command line  
+Double clicking `OC-tool` in the Finder is the same as running `./OC-tool -uo build release` in the command line  
 
 ---
 
@@ -41,9 +41,12 @@ version - lowercase v - print the version info then exit
 
 **-T**  
 Text based User Interface - doesn't do much right now, just an idea I'm playing with  
+`./OC-tool -T` with no options will default to `build` `release` options  
+`./OC-tool -T build release` will show current settings in `RELEASE/config.plist`  
+`./OC-tool -T build debug` will show current settings in `DEBUG/config.plist`  
 
 **-U**  
-Update - uppercase U - functions same as lowercase -u option but will only build the EFI if there were changes  
+Update - uppercase U - functions same as lowercase -u option but will only build the EFI if there were updates to existing resources  
 
 **-V**  
 Verbose - uppercase V - output all messages to the screen instead of the log file.  Useful for getting more detail when checking for updates `./OC-tool -uV`  
