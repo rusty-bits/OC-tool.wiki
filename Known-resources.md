@@ -5,7 +5,6 @@ AcpiTestApp.efi = https://github.com/acidanthera/OcSupportPkg
 AirportBrcmFixup.kext = https://github.com/acidanthera/AirportBrcmFixup  
 ApfsDriverLoader.efi = https://github.com/acidanthera/AppleSupportPkg  
 AppleALC.kext = https://github.com/acidanthera/AppleALC  
-AppleGenericInput.efi = https://github.com/acidanthera/AppleSupportPkg  
 AppleImageLoader.efi = https://github.com/acidanthera/AppleSupportPkg  
 AppleIntelInfo.kext = https://github.com/headkaze/AppleIntelInfo  
 AsusSMC.kext = https://github.com/hieplpvip/AsusSMC  
