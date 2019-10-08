@@ -40,7 +40,7 @@ update - lowercase u - if used alone `./OC-tool -u` it will check for updates on
 version - lowercase v - print the version info then exit  
 
 **-T**  
-Text based User Interface - doesn't do much right now, just an idea I'm playing with  
+Text based User Interface - view and edit certain config.plist settings  
 `./OC-tool -T` with no options will default to `build` `release` options  
 `./OC-tool -T build release` will show current settings in `RELEASE/config.plist`  
 `./OC-tool -T build debug` will show current settings in `DEBUG/config.plist`  
