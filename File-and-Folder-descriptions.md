@@ -8,6 +8,8 @@ The tool will automatically build the required vault files based on the setting 
 
 `Sample.plist` and `SampleFull.plist` are from github.com/acidanthera/OpenCorePkg/Docs and will also be found locally in `OC-tool/resources/UDK/OpenCorePkg/Docs` they are updated when the update command is used, there is a notification if they have been updated, check the `OpenCorePkg/Docs/Configuration.pdf` document and update `RELEASE/config.plist` or `DEBUG/config.plist` when needed  
 
+`Configuration.pdf` symbolic link to the OpenCore configuration file  
+
 ---
 
 **Descriprion of files in `DEBUG` and `RELEASE` directories:**
