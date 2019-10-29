@@ -27,7 +27,7 @@ Double clicking `OC-tool` in the Finder is the same as running `./OC-tool -uo bu
 **-h**  
 help - shows the help text and then exits  
 
-**-i**
+**-i**  
 ignore - ignores a resource if it does not exist in the .tool-files/repo.plist or extras directory, all other resources enabled in `config.plist` will still be built. This option can be used to enter the TUI and make changes without having to edit the config.plist
 
 **-o**  
