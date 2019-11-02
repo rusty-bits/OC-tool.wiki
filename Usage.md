@@ -28,7 +28,7 @@ Double clicking `OC-tool` in the Finder is the same as running `./OC-tool -uo bu
 help - shows the help text and then exits  
 
 **-i**  
-ignore - ignores a resource if it does not exist in the .tool-files/repo.plist or extras directory, all other resources enabled in `config.plist` will still be built. This option can be used to enter the TUI and make changes without having to edit the config.plist
+ignore - ignores a resource if it does not exist in the .tool-files/repo.plist or extras directory, all other resources enabled in `config.plist` will still be built. This option can be used to enter the TUI and make changes without having to edit the config.plist  
 
 **-o**  
 open - opens up to the EFI folder in macOS Finder when the build is complete  
@@ -44,6 +44,7 @@ version - lowercase v - print the version info then exit
 
 **-T or -t**  
 Text based User Interface - visually enable/disable kexts, drivers and quirks  
+Notes:  
 `./OC-tool -T` with no options will default to `build` `release` options  
 `./OC-tool -T build release` will use current settings in `RELEASE/config.plist`  
 `./OC-tool -T build debug` will use current settings in `DEBUG/config.plist`  
@@ -56,5 +57,6 @@ Verbose - uppercase V - output all messages to the screen instead of the log fil
 
 **-X**  
 remove - uppercase X - removes the downloaded and built resources stored in the `resources` directory.  If used alone `./OC-tool -X` it will remove the resources directory and exit.  If used before a command `./OC-tool -X build ...` it will first delete the resources then perform the command.  
+Notes:  
 If used before the update option `./OC-tool -Xu ...` the `resources` directory will be removed but OC-tool itself will still be checked for updates.  
 If used after the update option `./OC-tool -uX ...` the `resources` will not be removed.  Why would you want to update the `resources` only to delete them?  
