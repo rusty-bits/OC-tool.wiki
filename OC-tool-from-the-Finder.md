@@ -20,14 +20,14 @@ Open the Terminal app and enter `git clone https://github.com/rusty-bits/OC-tool
 
 ***
 
-### 4. Note any errors  
+### 4. OC-tool will note any needed files that it can't build  
 [[images/finder04.png]]  
 
-Here `HfsPlus.efi` is enabled in `config.plist` but there is no repo to build it from.   
+Shown here, `HfsPlus.efi` is enabled in `config.plist` but there is no repo to build it from.     
 
 ***
 
-### 5. Correct the errors  
+### 5. Fix missing file for this example  
 [[images/finder05.png]]  
 
 Place `HfsPlus.efi` in the `extras` folder then double click `OC-tool` to continue  
@@ -47,8 +47,8 @@ Tool will
 ### 7. Done  
 [[images/finder07.png]]
 
-When finished, OC-tool will open up to the `EFI` folder in the Finder  
-Keep note of any warnings, for example shown here is the warning that the `Sample.plist` structure has changed. This indicates some changes were made to OpenCore and you should check and update your `config.plist` file.  
+When finished, OC-tool will open up to the `EFI` folder in the macOS Finder  
+Keep note of any warnings, for example shown here is the warning that the `Sample.plist` structure from acidanthera has changed. This indicates some changes were made to OpenCore and you should check and update your `config.plist` file.  
 
 ***
 
@@ -60,7 +60,7 @@ On subsequent runs, OC-tool will
 - pull or build new or changed resources  
 - create a new `EFI` based on any changes made in `config.plist`  
 
-Shown here `IntelMausi.kext` was enabled, `HfsPlus.efi` and `AppleGenericInput.efi` were disabled.  
+Shown here, `IntelMausi.kext` was enabled, `HfsPlus.efi` and `AppleGenericInput.efi` were disabled.  
 
 ***
 
