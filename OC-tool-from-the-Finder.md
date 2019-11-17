@@ -1,3 +1,5 @@
+## This is showing examples from version 1.8 of the tool, I will update to new examples soon, but the usage is similar, the only big difference is that the `config.plist` used needs to be placed in the `INPUT` folder, not the `RELEASE` folder  
+
 For those who wish to use the tool from the Finder rather than the Terminal you can double click on the tool which is the same as running `./OC-tool -uo build release` in the terminal.  
 Keep in mind that this is still a command line tool, so `xcodebuild`, `nasm`, and `mtoc` tools will still need to be present.  
 
