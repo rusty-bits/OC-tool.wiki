@@ -6,29 +6,39 @@ The tool will automatically build the required vault files based on the setting 
 
 **Description of files in `Docs` directory:**
 
-`Sample.plist` and `SampleFull.plist` are from github.com/acidanthera/OpenCorePkg/Docs and will also be found locally in `OC-tool/resources/UDK/OpenCorePkg/Docs` they are updated when the update command is used, there is a notification if they have been updated, check the `OpenCorePkg/Docs/Configuration.pdf` document and update `RELEASE/config.plist` or `DEBUG/config.plist` when needed  
+`Sample.plist` and `SampleFull.plist` are from github.com/acidanthera/OpenCorePkg/Docs and will also be found locally in `OC-tool/resources/UDK/OpenCorePkg/Docs` 
 
-`Configuration.pdf` symbolic link to the OpenCore configuration file  
+`AcpiSamples` symbolic link to acidanthera OpenCorePkg AcpiSamples folder  
+
+`Differences.pdf` symbolic link to acidanthera OpenCorePkg differences  
+
+`Configuration.pdf` symbolic link to the acidanthera OpenCore configuration file  
+
+`tool-changelog.md` changes in OC-tool  
 
 ---
 
-**Descriprion of files in `DEBUG` and `RELEASE` directories:**
+**Descriprion of files in `INPUT` directory:**
 
 `config.plist` is the config file that is used to see which drivers and kexts will be built, it is then copied to `EFI/OC/config.plist`  
-
-The completed `EFI` folder will be placed in the appropriate `DEBUG` or `RELEASE` directory.  
 
 ---
 
 **Description of files in `.tool-files` directory:**  
 
-`base-resources` base resources for EFI directory  
+`description.txt` holds text descriptions of acpi/efi/kext/quirks for use in TUI mode (option -t or -T)  
 
-`repo.plist` plist linking efi and kext files to their repositories  
+`git_repo.json` locations of prebuilt releases and source code  
 
-`requirements` tools required to build EFI  
+`help.msg` shown with `./OC-tool -h` option  
 
-`usage.msg` usage message  
+`key.msg` shown in TUI mode `./OC-tool -t`  
+
+`xxxx-base-resources` base resources for EFI directory  
+
+`requirements` tools required on system to build EFI  
+
+`usage.msg` shown on improper command line usage  
 
 `help.msg` message shown with the -h option  
 
@@ -37,11 +47,6 @@ The completed `EFI` folder will be placed in the appropriate `DEBUG` or `RELEASE
 **Description of `extras` directory:**  
 
 Kexts, Drivers, and ACPI files that OpenCore-tool can not build or that you want built in a certain way are placed in the `extras` directory.  They will then be copied to the appropriate place in the new `EFI` if needed.  
-
-The build command first builds what it can, and then will check the extras directory for any files needed in the EFI directory.  
-The copy command first checks the extras directory for needed files, and uses those if they are found, then it will build any remaining files needed for the EFI directory.  
-
-The one exception is ACPI files, the tool will always use an ACPI file found in the extras directory before trying to compile a .dsl file (if one exists) for both the build and copy commands.   
 
 Here, the HfsPlus.efi file is enabled in `config.plist` but no resources exist for the tool to build it.  
 Obtain HfsPlus.efi, place it in the `extras` directory then run the command again.  
