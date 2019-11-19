@@ -32,14 +32,14 @@ don't use debug version - not recommended if you need help with certain issues
 **-s**  
 latest source - build from source instead of using prebuilt releases  
 
-**-v**  
-version - lowercase v - print the version info then exit  
-
-**-T or -t**  
+**-t**  
 Text based User Interface - visually enable/disable kexts, drivers and quirks, get descriptions of files and quirks, and see potential issues easier     
 
+**-v**  
+verbose - lowercase v - output all messages to the screen instead of the log file.  
+
 **-V**  
-Verbose - uppercase V - output all messages to the screen instead of the log file.  
+Version - uppercase V - print the version info then exit  
 
 **-X**  
 remove - uppercase X - removes the downloaded/built resources stored in the `resources` directory.  
