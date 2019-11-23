@@ -18,7 +18,8 @@ not yet implemented
 help - shows the help text and then exits  
 
 **-i**  
-ignore - ignores a resource if it does not exist in the .tool-files/git_repo.json or extras directory, all other resources enabled in `config.plist` will still be built. This option can be used to enter the TUI and make changes without having to edit the config.plist  
+ignore - ignores a resource if it does not exist in the `.tool-files/git_repo.json` or extras directory  
+useful for checking on missing files or config.plist issues  
 
 **-o**  
 open - opens up to the new EFI folder in macOS Finder when the build is complete  
@@ -27,19 +28,19 @@ open - opens up to the new EFI folder in macOS Finder when the build is complete
 quiet - suppress output messages on the command line  
 
 **-r**  
-don't use debug version - not recommended if you need help with certain issues  
+do not include debug symbol files - may make debugging issues more difficult  
 
 **-s**  
-latest source - build from source instead of using prebuilt releases  
+latest source - build from source instead of using prebuilts  
 
 **-t**  
-Text based User Interface - visually enable/disable kexts, drivers and quirks, get descriptions of files and quirks, and see potential issues easier     
+Text based User Interface - visually enable/disable kexts, drivers and quirks, get descriptions of files and quirks, and see potential issues  
 
 **-v**  
-verbose - lowercase v - output all messages to the screen instead of the log file.  
+verbose - lowercase v - output all messages to the screen instead of the log file  
 
 **-V**  
 Version - uppercase V - print the version info then exit  
 
 **-X**  
-remove - uppercase X - removes the downloaded/built resources stored in the `resources` directory.  
+remove - uppercase X - removes the downloaded/built resources stored in the `resources` directory  
