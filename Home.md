@@ -1,8 +1,12 @@
 ## Welcome to the OC-tool wiki!  
 
-This tool will download and build an `EFI` folder for the [OpenCore bootloader front end](https://github.com/acidanthera/OpenCorePkg).  
+Oc-tool is a POSIX shell script that builds an OpenCore `EFI` folder for the [OpenCore bootloader](https://github.com/acidanthera/OpenCorePkg) from an OpenCore `config.plist`  
 
-The tool will read an OpenCore `config.plist` file to see what Kexts, Drivers, Tools, and ACPI files are enabled. It downloads and builds all required resources and then creates an `EFI` folder that can be dropped into a boot partition. It also checks the Misc/Security/RequireVault setting in `config.plist` and builds the required `vault.plist` and `vault.sig` files automatically if needed.  
+It will download from prebuilt sources by default, no need to use macOS to create the `EFI` folder.  
+
+It will also build from source, but this does require the use of Xcode-tools so as far as I know compiling from source will need macOS.  
+
+The tool reads an OpenCore `config.plist` file and makes a list of the Kexts, Drivers, Tools, and ACPI files that are enabled. It downloads or builds all required resources and then creates a complete `EFI` folder that can be dropped into a boot partition. It also checks the Misc/Security/RequireVault setting in `config.plist` and builds the required `vault.plist` and `vault.sig` files automatically if needed.  
 
 ---
 
