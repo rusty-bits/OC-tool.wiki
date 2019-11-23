@@ -26,9 +26,11 @@ The tool will automatically build the required vault files based on the setting 
 
 **Description of files in `.tool-files` directory:**  
 
-`description.txt` holds text descriptions of acpi/efi/kext/quirks for use in TUI mode (option -t or -T)  
+`description.txt` holds text descriptions of acpi/efi/kext/quirks for use in TUI mode (-t option)  
 
 `git_repo.json` locations of prebuilt releases and source code  
+
+`git_repo.json.txt` text file of prebuilt releases  
 
 `help.msg` shown with `./OC-tool -h` option  
 
@@ -36,7 +38,7 @@ The tool will automatically build the required vault files based on the setting 
 
 `xxxx-base-resources` base resources for EFI directory  
 
-`requirements` tools required on system to build EFI  
+`requirements` tools required on system to compile EFI files  
 
 `usage.msg` shown on improper command line usage  
 
