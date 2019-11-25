@@ -1,8 +1,8 @@
 ## Welcome to the OC-tool wiki!  
 
-Oc-tool is a POSIX shell script that builds an OpenCore `EFI` folder for the [OpenCore bootloader](https://github.com/acidanthera/OpenCorePkg) from an OpenCore `config.plist`  
+OC-tool is a POSIX shell script that builds an OpenCore `EFI` folder for the [OpenCore bootloader](https://github.com/acidanthera/OpenCorePkg) from an OpenCore `config.plist`  
 
-It will download from prebuilt sources by default, no need to use macOS to create the `EFI` folder.  
+It will download from prebuilt sources by default, no need to use macOS or Xcode to create the resources for the `EFI` folder.  
 
 It will also build from source, but this does require the use of Xcode-tools so as far as I know compiling from source will need macOS.  
 
