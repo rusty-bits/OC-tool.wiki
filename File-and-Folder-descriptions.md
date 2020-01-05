@@ -42,8 +42,6 @@ The tool will automatically build the required vault files based on the setting 
 
 `usage.msg` shown on improper command line usage  
 
-`help.msg` message shown with the -h option  
-
 ---
 
 **Description of `extras` directory:**  
