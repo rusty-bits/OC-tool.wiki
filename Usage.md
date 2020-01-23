@@ -12,7 +12,6 @@ Double clicking `OC-tool` in the Finder is the same as running `./OC-tool -o` fr
 
 **-d**  
 prebuilt daily - makes an EFI using prebuilt daily repos  
-not yet implemented  
 
 **-h**  
 help - shows the help text and then exits  
@@ -28,7 +27,8 @@ open - opens up to the new EFI folder in macOS Finder when the build is complete
 quiet - suppress output messages on the command line  
 
 **-r**  
-do not include debug symbol files - may make debugging issues more difficult  
+build release version - do not include debug symbol files  
+may make debugging issues more difficult  
 
 **-s**  
 latest source - build from source instead of using prebuilts  
