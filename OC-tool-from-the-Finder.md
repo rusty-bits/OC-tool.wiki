@@ -15,9 +15,9 @@ Open the Terminal app and enter `git clone https://github.com/rusty-bits/OC-tool
 [[images/finder02.png]]  
 
 ***
-### 3. Copy your `config.plist` to the `RELEASE` folder, then run `OC-tool`  
+### 3. Copy your `config.plist` to the `INPUT` folder, then run `OC-tool`  
 [[images/finder03.png]]  
-1. copy `config.plist` into the `RELEASE` folder  
+1. copy `config.plist` into the `INPUT` folder  
 2. double-click `OC-tool` to run it  
 
 ***
