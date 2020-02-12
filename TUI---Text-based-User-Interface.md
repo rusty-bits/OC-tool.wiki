@@ -1,4 +1,4 @@
-## Using the -t option will open up the TUI, or Text based User Interface  
+## Using the -t option will open up the TUI  
 
 The first page will be the summary screen  
 [[images/optT.png]]
