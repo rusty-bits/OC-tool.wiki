@@ -20,6 +20,9 @@ help - shows the help text and then exits
 ignore - ignores a resource if it does not exist in the `.tool-files/git_repo.json` or extras directory  
 useful for checking on missing files or config.plist issues  
 
+**-n**  
+no scan - do not scan config.plist for missing/extra fields  
+
 **-o**  
 open - opens up to the new EFI folder in macOS Finder when the build is complete  
 
@@ -38,6 +41,12 @@ Text based User Interface - visually enable/disable kexts, drivers and quirks, g
 
 **-v**  
 verbose - lowercase v - output all messages to the screen instead of the log file  
+
+**-F**  
+Full - uppercase F - use SampleFull.plist when scanning for missing/extra fields in the INPUT config.plist  
+
+**-N**  
+no updates - uppercase N - do not look for updates or download any files before building, just build from current local resources if possible  
 
 **-V**  
 Version - uppercase V - print the version info then exit  
