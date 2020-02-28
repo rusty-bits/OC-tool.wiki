@@ -12,8 +12,8 @@
 `cd OC-tool`  
 
 - The `config.plist` file that OC-tool will use for this example needs to be copied into the INPUT directory  
-For this example we will copy the SampleFull.plist from the OpenCorePkg repository which is also in the Docs directory  
-`cp Docs/SampleFull.plist INPUT/config.plist`  
+For this example we will copy the Sample.plist from the OpenCorePkg repository which is also in the Docs directory  
+`cp Docs/Sample.plist INPUT/config.plist`  
 
 - The `config.plist` needs to be edited for resources and options specific to the hardware it will run on.  
 The [Configuration.pdf](https://github.com/acidanthera/OpenCorePkg/blob/master/Docs/Configuration.pdf) document from the [acidanthera/OpenCorePkg](https://github.com/acidanthera/OpenCorePkg) repository explains the settings in some detail. Take the time to read it and then edit your `config.plist`   
