@@ -12,7 +12,7 @@ The tool reads an OpenCore `config.plist` file and makes a list of the Kexts, Dr
 
 **Notes:**
    
-- ACPI files are always copied from `extras` if they exist there, and are enabled in `config.plist`  
+- Resources are always copied from `extras` first if they exist there and are enabled in `config.plist`  
 - rewrote code to be POSIX compliant so it will run without issue in sh  
 
 ---
