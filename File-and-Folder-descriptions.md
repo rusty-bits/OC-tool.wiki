@@ -22,6 +22,11 @@ The tool will automatically build the required vault files based on the setting 
 
 `config.plist` is the config file that is used to see which drivers and kexts will be built, it is then copied to `EFI/OC/config.plist`  
 
+`Resources/Audio/...`  if using `OpenCanopy` the resources can either be placed here in the `INPUT` folder  
+`Resources/Font/...`   or in the `extras` folder.  OC-tool will automatically copy them to the `OUTPUT/EFI`  
+`Resources/Image/...`  The `extras` folder will take priority over the `INPUT` folder  
+`Resources/Label/...`  
+
 ---
 
 **Description of files in `.tool-files` directory:**  
