@@ -1,12 +1,12 @@
 **Vault files:**
 
-The tool will automatically build the required vault files based on the setting of the `RequireVault` field in `config.plist` and place them in the `EFI/OC` directory
+The tool will automatically build the required vault files based on the setting of the `Vault` field in `config.plist` and place them in the `EFI/OC` directory
 
 ---
 
 **Description of files in `Docs` directory:**
 
-`Sample.plist` and `SampleFull.plist` are from github.com/acidanthera/OpenCorePkg/Docs and will also be found locally in `OC-tool/resources/UDK/OpenCorePkg/Docs` 
+`Sample.plist` and `SampleCustom.plist` are from github.com/acidanthera/OpenCorePkg/Docs and will also be found locally in `OC-tool/resources/UDK/OpenCorePkg/Docs` 
 
 `AcpiSamples` symbolic link to acidanthera OpenCorePkg AcpiSamples folder  
 
@@ -14,7 +14,7 @@ The tool will automatically build the required vault files based on the setting 
 
 `Configuration.pdf` symbolic link to the acidanthera OpenCore configuration file  
 
-`tool-changelog.md` changes in OC-tool  
+`tool-changelog.md` changes in OC-tool (for times I get around to updating it)  
 
 ---
 
@@ -48,7 +48,7 @@ The tool will automatically build the required vault files based on the setting 
 
 Kexts, Drivers, and ACPI files that OpenCore-tool can not build or that you want built in a certain way are placed in the `extras` directory.  They will then be copied to the appropriate place in the new `EFI` if needed.  
 
-Here, the HfsPlus.efi file is enabled in `config.plist` but no resources exist for the tool to build it.  
+For example, the HfsPlus.efi file is enabled in `config.plist` but no resources exist for the tool to build it.  
 Obtain HfsPlus.efi, place it in the `extras` directory then run the command again.  
 
 [[images/fileNotFound.png]]
