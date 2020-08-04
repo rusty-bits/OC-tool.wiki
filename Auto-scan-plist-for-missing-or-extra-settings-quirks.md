@@ -1,4 +1,4 @@
-When run, OC-tool will compare the INPUT config.plist with the Sample.plist (or SampleFull.plist if the -F option is used)  
+When run, OC-tool will compare the INPUT config.plist with the Sample.plist (or SampleCustom.plist if the -C option is used)  
 If any missing/extra fields are found it will give a notification  
 [[images/scanNo.png]]
 
