@@ -29,10 +29,6 @@ open - opens up to the new EFI folder in macOS Finder when the build is complete
 **-q**  
 quiet - suppress output messages on the command line  
 
-**-r**  
-build release version - do not include debug symbol files  
-may make debugging issues more difficult  
-
 **-s**  
 latest source - build from source instead of using prebuilts  
 
@@ -42,8 +38,11 @@ Text based User Interface - visually enable/disable kexts, drivers and quirks, g
 **-v**  
 verbose - lowercase v - output all messages to the screen instead of the log file  
 
-**-F**  
-Full - uppercase F - use SampleFull.plist when scanning for missing/extra fields in the INPUT config.plist  
+**-C**  
+Custom - uppercase C - use SampleCustom.plist when scanning for missing/extra fields in the INPUT config.plist  
+
+**-D**  
+Debug - uppercase D - build DEBUG version of OpenCore, drivers and kexts instead of RELEASE version    
 
 **-N**  
 no updates - uppercase N - do not look for updates or download any files before building, just build from current local resources if possible  
