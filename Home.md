@@ -12,7 +12,7 @@ The tool reads an OpenCore `config.plist` file and makes a list of the Kexts, Dr
 
 **Notes:**
    
-- Resources are always copied from `extras` first if they exist there and are enabled in `config.plist`  
+- enabled resources that are found in the `extras` folder will take priority and OC-tool will use that copy instead of downloading or building something newer    
 - rewrote code to be POSIX compliant so it will run without issue in sh  
 
 ---
